@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Политика конфиденциальности — LiteTime</title>
+  <style>
+    :root {
+      --bg: #f8f9fa;
+      --surface: #ffffff;
+      --text: #1a1a2e;
+      --muted: #6b7280;
+      --border: #e6e8eb;
+      --brand: #3db87a;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1117;
+        --surface: #1c1e27;
+        --text: #e8e8f0;
+        --muted: #8b919e;
+        --border: #2a2d38;
+        --brand: #3db87a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      padding: 0 20px;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 48px 0 80px; }
+    header {
+      display: flex; align-items: center; gap: 14px; margin-bottom: 8px;
+    }
+    .logo {
+      width: 44px; height: 44px; border-radius: 12px; flex: none;
+      background: linear-gradient(135deg, #3db87a, #2ec4b6);
+      display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 20px;
+    }
+    h1 { font-size: 28px; margin: 0; letter-spacing: -.02em; }
+    .meta { color: var(--muted); font-size: 14px; margin: 4px 0 32px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; padding: 22px 24px; margin: 18px 0;
+    }
+    h2 {
+      font-size: 19px; margin: 34px 0 10px; letter-spacing: -.01em;
+      border-left: 3px solid var(--brand); padding-left: 10px;
+    }
+    h3 { font-size: 16px; margin: 18px 0 6px; }
+    a { color: var(--brand); }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    code {
+      background: rgba(61,184,122,.12); color: var(--brand);
+      padding: 1px 6px; border-radius: 6px; font-size: .92em;
+    }
+    .note { color: var(--muted); font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 14.5px; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; }
+    .fill { background: rgba(255,159,67,.15); border-radius: 6px; padding: 1px 6px; }
+    footer { margin-top: 40px; color: var(--muted); font-size: 13px; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">L</div>
+      <h1>Политика конфиденциальности</h1>
+    </header>
+    <div class="meta">Приложение <strong>LiteTime</strong> · Дата вступления в силу: <span class="fill">07.07.2026</span></div>
+
+    <div class="card">
+      Настоящая Политика описывает, какие данные обрабатывает мобильное
+      приложение <strong>LiteTime</strong> («Приложение», «мы»), для чего и как
+      вы можете ими управлять. Устанавливая и используя Приложение, вы
+      соглашаетесь с условиями этой Политики.
+    </div>
+
+    <h2>1. Кто мы</h2>
+    <p>
+      Разработчик Приложения: <span class="fill">EasyCode</span>.
+      Контакт для вопросов о конфиденциальности:
+      <a href="mailto:PLACEHOLDER@example.com"><span class="fill">PLACEHOLDER@example.com</span></a>.
+      Идентификатор приложения: <code>dev.easycode.litetime</code>.
+    </p>
+
+    <h2>2. Какие данные мы обрабатываем</h2>
+
+    <h3>2.1. Данные, которые вы вводите (хранятся на устройстве)</h3>
+    <p>
+      Приложение работает без регистрации и учётной записи. Данные, которые вы
+      вводите, сохраняются <strong>локально на вашем устройстве</strong> и не
+      передаются на наши серверы:
+    </p>
+    <ul>
+      <li>профиль: имя, пол, возраст (год), рост, вес, уровень активности, цель, единицы измерения;</li>
+      <li>дневник питания: приёмы пищи, калории и БЖУ;</li>
+      <li>вода, вес и его история, избранные продукты, настройки приложения.</li>
+    </ul>
+    <p class="note">
+      Эти данные вы можете в любой момент удалить внутри Приложения
+      (Настройки → «Стереть все данные») или удалив Приложение.
+    </p>
+
+    <h3>2.2. Данные, собираемые автоматически (третьими сервисами)</h3>
+    <table>
+      <tr><th>Данные</th><th>Зачем</th><th>Сервис</th></tr>
+      <tr><td>Аналитика использования, события, характеристики устройства, приблизительный регион</td><td>Понимать, как работает Приложение, и улучшать его</td><td>Google Firebase Analytics</td></tr>
+      <tr><td>Рекламный идентификатор, взаимодействие с рекламой, данные устройства</td><td>Показ рекламы (в т.ч. персонализированной)</td><td>Google AdMob</td></tr>
+      <tr><td>Токен push-уведомлений</td><td>Отправка уведомлений</td><td>Firebase Cloud Messaging</td></tr>
+      <tr><td>Поисковый запрос продукта</td><td>Поиск продуктов в базе Open Food Facts</td><td>Open Food Facts</td></tr>
+    </table>
+
+    <h3>2.3. Камера</h3>
+    <p>
+      Приложение запрашивает доступ к камере <strong>только</strong> для
+      сканирования штрихкодов продуктов. Изображение обрабатывается на
+      устройстве и <strong>не сохраняется и не передаётся</strong>.
+    </p>
+
+    <h2>3. Как мы используем данные</h2>
+    <ul>
+      <li>обеспечивать работу функций (дневник, статистика, напоминания);</li>
+      <li>улучшать Приложение на основе обезличенной аналитики;</li>
+      <li>показывать рекламу для поддержки бесплатного распространения;</li>
+      <li>отправлять напоминания вести дневник (если вы их включили).</li>
+    </ul>
+
+    <h2>4. Сторонние сервисы</h2>
+    <p>Приложение использует сторонние сервисы с собственными политиками конфиденциальности:</p>
+    <ul>
+      <li>Google (Firebase, AdMob) — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Политика конфиденциальности Google</a></li>
+      <li>Google AdMob — <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">использование данных AdMob</a></li>
+      <li>Open Food Facts — <a href="https://world.openfoodfacts.org/privacy" target="_blank" rel="noopener">политика Open Food Facts</a></li>
+    </ul>
+
+    <h2>5. Реклама и рекламный идентификатор</h2>
+    <p>
+      Для показа рекламы AdMob может использовать рекламный идентификатор
+      устройства. Вы можете сбросить его или отключить персонализацию рекламы
+      в настройках устройства: Android → «Настройки» → «Конфиденциальность» →
+      «Реклама».
+    </p>
+
+    <h2>6. Хранение и удаление данных</h2>
+    <p>
+      Введённые вами данные хранятся локально до тех пор, пока вы их не удалите
+      или не удалите Приложение. Данные, собираемые Google (аналитика, реклама),
+      хранятся согласно политикам Google. Мы не продаём ваши данные.
+    </p>
+
+    <h2>7. Дети</h2>
+    <p>
+      Приложение не предназначено для детей младше 13 лет и не собирает
+      сознательно данные таких пользователей.
+    </p>
+
+    <h2>8. Безопасность</h2>
+    <p>
+      Локальные данные защищены средствами вашего устройства и операционной
+      системы. Передача запросов к сторонним сервисам осуществляется по
+      защищённому соединению (HTTPS).
+    </p>
+
+    <h2>9. Ваши права</h2>
+    <p>
+      Поскольку данные хранятся на устройстве, вы полностью контролируете их:
+      можете просматривать, изменять и удалять их прямо в Приложении, а также
+      управлять разрешениями (камера, уведомления) и рекламным идентификатором
+      в настройках устройства.
+    </p>
+
+    <h2>10. Изменения политики</h2>
+    <p>
+      Мы можем обновлять эту Политику. Актуальная версия всегда доступна по
+      этому адресу с указанием даты вступления в силу.
+    </p>
+
+    <h2>11. Контакты</h2>
+    <p>
+      По вопросам о конфиденциальности пишите на
+      <a href="mailto:PLACEHOLDER@example.com"><span class="fill">PLACEHOLDER@example.com</span></a>.
+    </p>
+
+    <footer>
+      © 2026 LiteTime. Все права защищены.
+    </footer>
+  </div>
+</body>
+</html>
